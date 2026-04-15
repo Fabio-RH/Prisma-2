@@ -1,4 +1,5 @@
-import {PrismaClient} from '@prisma/client';
+import { PrismaClient } from "@prisma/client";
+import "dotenv/config";
 
-//o código do databse será referenciado via const prisma
 export const prisma = new PrismaClient();
+//o código do databse será referenciado via const prisma
